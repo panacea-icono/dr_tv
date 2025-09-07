@@ -1,3 +1,12 @@
+<!-- PANACEA_ECOSYSTEM_HEADER -->
+# dr_tv_GPT
+
+> Parte del ecosistema Panacea | Icono SA. Hub: [Ton-telegram](https://github.com/panacea-icono/Ton-telegram)
+
+- Organización: [@panacea-icono](https://github.com/panacea-icono)
+- Documentación de repos: [/docs/REPOSITORIES.md](https://github.com/panacea-icono/Ton-telegram/tree/main/docs/REPOSITORIES.md)
+- Estructura y submódulos: [/docs/REPOS-STRUCTURE.md](https://github.com/panacea-icono/Ton-telegram/tree/main/docs/REPOS-STRUCTURE.md)
+
 # Dr TV - Ecosistema Panacea Icono
 
 Repositorio modular que presenta y unifica todo el ecosistema de Panacea Icono, incluyendo el Chat SDK para interacciones inteligentes.
